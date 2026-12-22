@@ -32,9 +32,10 @@ I am a materials engineer who uses atomistic simulation and machine learning to 
 <tr>
 <td width="50%" valign="top">
 <img src="assets/mxene.png" alt="Predicted against measured shielding effectiveness of MXene films" width="100%">
-<h3>EMI shielding of MXene films</h3>
+<h3><a href="https://github.com/JunaidHabibKhan/mxene-emi-shielding-ml">EMI shielding of MXene films</a></h3>
 <p>Predicting how well thin MXene films block electromagnetic interference, using 369 films from 53 papers and a physics-based input.</p>
 <p><b>Test R² of 0.87, with a mean error of 4.8 dB on a random test set.</b> Includes a ready-to-use prediction script.</p>
+<p><a href="https://github.com/JunaidHabibKhan/mxene-emi-shielding-ml">View the project</a></p>
 <p><code>XGBoost</code> <code>SHAP</code> <code>prediction intervals</code></p>
 </td>
 <td width="50%" valign="top">
@@ -47,7 +48,7 @@ I am a materials engineer who uses atomistic simulation and machine learning to 
 </tr>
 </table>
 
-*The MXene and hydrogen storage repositories will be linked here when they are released.*
+*The hydrogen storage repository will be linked here when it is released.*
 
 ## Laboratory work
 
