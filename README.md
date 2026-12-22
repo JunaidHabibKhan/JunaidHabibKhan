@@ -1,0 +1,72 @@
+<img src="assets/banner.svg" alt="Junaid Habib, computational materials science and machine learning" width="100%">
+
+I am a materials engineer who uses atomistic simulation and machine learning to understand and design materials for batteries, hydrogen storage and electromagnetic shielding. I also have hands-on experience making and testing materials in the lab.
+
+**I am looking for a PhD position in computational materials science, and I am available for freelance work.** Contact: [junaidhabib1097@gmail.com](mailto:junaidhabib1097@gmail.com)
+
+- **Education:** BS in Metallurgy and Materials Engineering, PIEAS, Islamabad (2026). CGPA 3.92/4.00, first in a class of 39, Gold Medal
+- **Research:** computational researcher at [DREAM](https://materialsdream.org), working on machine learning potentials for solid-state battery interfaces
+- **Publications:** two first-author manuscripts under review, both on machine learning for EMI shielding composites
+
+## Projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/battery.png" alt="Workflow from DFT and AIMD data to a neural network potential and large-scale molecular dynamics" width="100%">
+<h3>Solid-state battery interfaces</h3>
+<p>Studying how the Li₆PS₅Cl/LiCoO₂ interface degrades, using a neural network potential trained on first-principles data.</p>
+<p><b>Potential trained on 25,000 configurations, with an energy error of 7 meV/atom.</b> Interface simulations are running.</p>
+<p><code>DFT</code> <code>AIMD</code> <code>n2p2</code> <code>LAMMPS</code></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/argyrodite.png" alt="Predicted against measured ionic conductivity of argyrodites" width="100%">
+<h3>Ionic conductivity of solid electrolytes</h3>
+<p>Predicting the conductivity of lithium argyrodites from formula, sample form and temperature, using 898 measurements from 73 papers.</p>
+<p><b>Test R² of 0.73, with a typical error of a factor of 1.8.</b> With Waleed Nasir, Muhammad Saad Nawaz and Zafar Iqbal.</p>
+<p><code>CatBoost</code> <code>feature design</code> <code>scikit-learn</code></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<img src="assets/mxene.png" alt="Predicted against measured shielding effectiveness of MXene films" width="100%">
+<h3>EMI shielding of MXene films</h3>
+<p>Predicting how well thin MXene films block electromagnetic interference, using 369 films from 53 papers and a physics-based input.</p>
+<p><b>Test R² of 0.87, with a mean error of 4.8 dB on a random test set.</b> Includes a ready-to-use prediction script.</p>
+<p><code>XGBoost</code> <code>SHAP</code> <code>prediction intervals</code></p>
+</td>
+<td width="50%" valign="top">
+<img src="assets/hydrogen.png" alt="Six alloy parameters used by a machine learning model to predict H/M" width="100%">
+<h3>Hydrogen storage in high-entropy alloys</h3>
+<p>Predicting how much hydrogen an alloy can store from six composition parameters.</p>
+<p><b>In progress.</b> Builds on Saba Hameed's 2024 experiments, which Muhammad Saad Nawaz and I repeated in 2025.</p>
+<p><code>alloy design</code> <code>machine learning</code> <code>XRD</code></p>
+</td>
+</tr>
+</table>
+
+*Project repositories will be linked here as they are released.*
+
+## Laboratory work
+
+For my undergraduate thesis I synthesised MXene by LiF/HCl etching and prepared MXene and MXene/PVA films. The films reached a conductivity of up to 1.52 × 10⁵ S/m and 36 dB of X-band shielding at a thickness of 2.5 µm.
+
+## Skills
+
+| Area | Tools and methods |
+|---|---|
+| Atomistic simulation | DFT, AIMD, NEB, n2p2, LAMMPS |
+| Machine learning | Python, scikit-learn, PyTorch, CatBoost, SHAP |
+| Apps and data | Streamlit, PostgreSQL |
+| Characterization | XRD, SEM, Raman, photoluminescence, four-point probe, vector network analyzer |
+
+## Freelance work I can help with
+
+- Machine learning models that predict material properties, with clear explanations of what drives them
+- Collecting and cleaning materials data from published papers
+- Interactive web apps for prediction and process calculations, such as the furnace charge optimizer I built during an internship at QADCAST
+- Data analysis and figures for research
+
+## Contact
+
+Email: [junaidhabib1097@gmail.com](mailto:junaidhabib1097@gmail.com) · Islamabad, Pakistan
