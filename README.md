@@ -14,16 +14,18 @@ I am a materials engineer who uses atomistic simulation and machine learning to 
 <tr>
 <td width="50%" valign="top">
 <img src="assets/battery.png" alt="Workflow from DFT and AIMD data to a neural network potential and large-scale molecular dynamics" width="100%">
-<h3>Solid-state battery interfaces</h3>
+<h3><a href="https://github.com/JunaidHabibKhan/lpscl-lco-interface-mlff">Solid-state battery interfaces</a></h3>
 <p>Studying how the Li₆PS₅Cl/LiCoO₂ interface degrades, using a neural network potential trained on first-principles data.</p>
 <p><b>Potential trained on 25,000 configurations, with an energy error of 7 meV/atom.</b> Interface simulations are running.</p>
+<p><a href="https://github.com/JunaidHabibKhan/lpscl-lco-interface-mlff">View the project</a></p>
 <p><code>DFT</code> <code>AIMD</code> <code>n2p2</code> <code>LAMMPS</code></p>
 </td>
 <td width="50%" valign="top">
 <img src="assets/argyrodite.png" alt="Predicted against measured ionic conductivity of argyrodites" width="100%">
-<h3>Ionic conductivity of solid electrolytes</h3>
+<h3><a href="https://github.com/JunaidHabibKhan/argyrodite-conductivity-ml">Ionic conductivity of solid electrolytes</a></h3>
 <p>Predicting the conductivity of lithium argyrodites from formula, sample form and temperature, using 898 measurements from 73 papers.</p>
 <p><b>Test R² of 0.73, with a typical error of a factor of 1.8.</b> With Waleed Nasir, Muhammad Saad Nawaz and Zafar Iqbal.</p>
+<p><a href="https://github.com/JunaidHabibKhan/argyrodite-conductivity-ml">View the project</a></p>
 <p><code>CatBoost</code> <code>feature design</code> <code>scikit-learn</code></p>
 </td>
 </tr>
@@ -45,7 +47,7 @@ I am a materials engineer who uses atomistic simulation and machine learning to 
 </tr>
 </table>
 
-*Project repositories will be linked here as they are released.*
+*The MXene and hydrogen storage repositories will be linked here when they are released.*
 
 ## Laboratory work
 
