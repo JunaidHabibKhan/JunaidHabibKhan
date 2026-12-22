@@ -22,10 +22,10 @@ I am a materials engineer who uses atomistic simulation and machine learning to 
 </td>
 <td width="50%" valign="top">
 <img src="assets/argyrodite.png" alt="Predicted against measured ionic conductivity of argyrodites" width="100%">
-<h3><a href="https://github.com/JunaidHabibKhan/argyrodite-conductivity-ml">Ionic conductivity of solid electrolytes</a></h3>
+<h3><a href="https://github.com/JunaidHabibKhan/Li-Argyrodite-IonicConductivity-ML">Ionic conductivity of solid electrolytes</a></h3>
 <p>Predicting the conductivity of lithium argyrodites from formula, sample form and temperature, using 898 measurements from 73 papers.</p>
 <p><b>Test R² of 0.73, with a typical error of a factor of 1.8.</b> With Waleed Nasir, Muhammad Saad Nawaz and Zafar Iqbal.</p>
-<p><a href="https://github.com/JunaidHabibKhan/argyrodite-conductivity-ml">View the project</a></p>
+<p><a href="https://github.com/JunaidHabibKhan/Li-Argyrodite-IonicConductivity-ML">View the project</a></p>
 <p><code>CatBoost</code> <code>feature design</code> <code>scikit-learn</code></p>
 </td>
 </tr>
