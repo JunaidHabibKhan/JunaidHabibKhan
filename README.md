@@ -52,7 +52,8 @@ I am a materials engineer who uses atomistic simulation and machine learning to 
 
 ## Laboratory work
 
-For my undergraduate thesis I synthesised MXene by LiF/HCl etching and prepared MXene and MXene/PVA films. The films reached a conductivity of up to 1.52 × 10⁵ S/m and 36 dB of X-band shielding at a thickness of 2.5 µm.
+- **High-entropy alloys for hydrogen storage (2025):** with Muhammad Saad Nawaz, I synthesised Hf-Cr-Ni-Fe-Co alloys by high-energy ball milling and Ti-Ta-Fe-Cr-Ni alloys by vacuum arc melting, reproducing Saba Hameed's 2024 work.
+- **MXene films for EMI shielding (undergraduate thesis):** I synthesised MXene by LiF/HCl etching and prepared MXene and MXene/PVA films. The films reached a conductivity of up to 1.52 × 10⁵ S/m and 36 dB of X-band shielding at a thickness of 2.5 µm.
 
 ## Skills
 
@@ -61,6 +62,7 @@ For my undergraduate thesis I synthesised MXene by LiF/HCl etching and prepared 
 | Atomistic simulation | DFT, AIMD, NEB, n2p2, LAMMPS |
 | Machine learning | Python, scikit-learn, PyTorch, CatBoost, SHAP |
 | Apps and data | Streamlit, PostgreSQL |
+| Synthesis | High-energy ball milling, vacuum arc melting, MXene etching and film preparation |
 | Characterization | XRD, SEM, Raman, photoluminescence, four-point probe, vector network analyzer |
 
 ## Freelance work I can help with
