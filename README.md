@@ -2,7 +2,7 @@
 
 I am a materials engineer who uses atomistic simulation and machine learning to understand and design materials for batteries, hydrogen storage and electromagnetic shielding. I also have hands-on experience making and testing materials in the lab.
 
-**I am looking for a PhD position in computational materials science, and I am available for freelance work.** Contact: [junaidhabib1097@gmail.com](mailto:junaidhabib1097@gmail.com)
+Contact: [junaidhabib1097@gmail.com](mailto:junaidhabib1097@gmail.com)
 
 - **Education:** BS in Metallurgy and Materials Engineering, PIEAS, Islamabad (2026). CGPA 3.92/4.00, first in a class of 39, Gold Medal
 - **Research:** computational researcher at [DREAM](https://materialsdream.org), working on machine learning potentials for solid-state battery interfaces
