@@ -30,48 +30,57 @@ Contact: [junaidhabib1097@gmail.com](mailto:junaidhabib1097@gmail.com)
 <p><code>CatBoost</code> <code>feature design</code> <code>scikit-learn</code></p>
 </td>
 </tr>
+
 <tr>
 <td width="50%" valign="top">
-<img src="assets/mxene.png" alt="Predicted against measured shielding effectiveness of MXene films" width="100%">
-<h3><a href="https://github.com/JunaidHabibKhan/mxene-emi-shielding-ml">EMI shielding of MXene films</a></h3>
-<p>Predicting how well thin MXene films block electromagnetic interference, using 369 films from 53 papers and a physics-based input.</p>
-<p><b>Test R² of 0.87, with a mean error of 4.8 dB on a random test set.</b> Includes a ready-to-use prediction script.</p>
-<p><a href="https://github.com/JunaidHabibKhan/mxene-emi-shielding-ml">View the project</a></p>
-<p><code>XGBoost</code> <code>SHAP</code> <code>prediction intervals</code></p>
+<img src="assets/mxene.png" alt="Machine learning predictions versus experimental electromagnetic shielding effectiveness of MXene-based composites" width="100%">
+<h3><a href="https://github.com/JunaidHabibKhan/mxene-emi-shielding-ml">AI-Driven Prediction and Inverse Design of MXene-Based Composites for EMI Shielding</a></h3>
+<p>Developing data-driven models to predict electromagnetic interference shielding effectiveness (EMI SE) of MXene–polymer composites by integrating experimental literature data, physics-informed descriptors, and computational materials science.</p>
+<p>Built an end-to-end machine learning pipeline encompassing data curation, feature engineering, model optimization, SHAP-based interpretability, and inverse design to identify material compositions and structural parameters for targeted shielding performance.</p>
+<p><a href="https://github.com/JunaidHabibKhan/mxene-emi-shielding-ml">Explore the project</a></p>
+<p><code>Python</code> <code>XGBoost</code> <code>Matminer</code> <code>SHAP</code> <code>Inverse Design</code> <code>Materials Informatics</code></p>
 </td>
+</tr>
+
+
+<tr>
 <td width="50%" valign="top">
-<img src="assets/hydrogen.png" alt="Six alloy parameters used by a machine learning model to predict H/M" width="100%">
-<h3>Hydrogen storage in high-entropy alloys</h3>
-<p>Predicting how much hydrogen an alloy can store from six composition parameters.</p>
-<p><b>In progress.</b> Builds on Saba Hameed's 2024 experiments, which Muhammad Saad Nawaz and I repeated in 2025.</p>
-<p><code>alloy design</code> <code>machine learning</code> <code>XRD</code></p>
+<img src="assets/hydrogen.png" alt="Experimental synthesis, characterization, and AI-assisted hydrogen storage research in high-entropy alloys" width="100%">
+<h3>Experimental Hydrogen Storage in High-Entropy Alloys: Toward AI-Assisted Materials Design</h3>
+<p>Investigating hydrogen storage behaviour in multi-principal element high-entropy alloys through experimental synthesis, phase characterization, and hydrogen sorption measurements.</p>
+<p>Synthesized HEAs using high-energy ball milling and arc melting, characterized phase formation through XRD, and evaluated hydrogen absorption using Sieverts' apparatus. Integrating machine learning with experimental composition, thermodynamic descriptors, processing conditions, and hydrogen storage data to establish composition–structure–property relationships and guide alloy design.</p>
+<p><code>High-Entropy Alloys</code> <code>Hydrogen Storage</code> <code>Experimental Materials Science</code> <code>Machine Learning</code> <code>Materials Informatics</code></p>
 </td>
 </tr>
 </table>
 
-*The hydrogen storage repository will be linked here when it is released.*
 
-## Laboratory work
 
-- **High-entropy alloys for hydrogen storage (2025):** with Muhammad Saad Nawaz, I synthesised Hf-Cr-Ni-Fe-Co alloys by high-energy ball milling and Ti-Ta-Fe-Cr-Ni alloys by vacuum arc melting.
-- **MXene films for EMI shielding (undergraduate thesis):** I synthesised MXene by LiF/HCl etching and prepared MXene and MXene/PVA films. The films reached a conductivity of up to 1.52 × 10⁵ S/m and 36 dB of X-band shielding at a thickness of 2.5 µm.
+## Laboratory and Experimental Research
 
-## Skills
+- **High-Entropy Alloys for Hydrogen Storage (2025):** Collaborated with Muhammad Saad Nawaz on the synthesis and characterization of high-entropy alloys for hydrogen storage. Prepared Hf–Cr–Ni–Fe–Co alloys through high-energy ball milling and Ti–Ta–Fe–Cr–Ni alloys through vacuum arc melting. Investigated phase formation using XRD and evaluated hydrogen absorption using Sieverts' apparatus.
 
-| Area | Tools and methods |
+- **MXene-Based Films for EMI Shielding (Undergraduate Thesis):** Synthesized Ti₃C₂Tₓ MXene through LiF/HCl-based etching and fabricated pristine MXene and MXene/PVA composite films. Investigated their electrical conductivity and electromagnetic shielding performance, achieving electrical conductivity of up to 1.52 × 10⁵ S/m and an X-band shielding effectiveness of 36 dB at a thickness of 2.5 µm.
+
+## Technical Skills
+
+| Research Area | Tools, Techniques and Methods |
 |---|---|
-| Atomistic simulation | DFT, AIMD, NEB, n2p2, LAMMPS |
-| Machine learning | Python, scikit-learn, PyTorch, CatBoost, SHAP |
-| Apps and data | Streamlit, PostgreSQL |
-| Synthesis | High-energy ball milling, vacuum arc melting, MXene etching and film preparation |
-| Characterization | XRD, SEM, Raman, photoluminescence, four-point probe, vector network analyzer |
+| **Atomistic Simulations** | Density Functional Theory (DFT), Ab Initio Molecular Dynamics (AIMD), Nudged Elastic Band (NEB), Quantum ESPRESSO, n2p2, LAMMPS |
+| **Artificial Intelligence & Machine Learning** | Python, NumPy, Pandas, Scikit-learn, PyTorch, XGBoost, CatBoost, SHAP, Matminer, Pymatgen |
+| **Computational Electromagnetics** | ANSYS HFSS, CST Studio Suite, FDTD |
+| **Data Science & Applications** | Streamlit, PostgreSQL, Data Visualization, Scientific Computing |
+| **Materials Synthesis** | High-Energy Ball Milling, Vacuum Arc Melting, MXene Etching, Thin-Film and Composite Fabrication |
+| **Materials Characterization** | XRD, SEM, Raman Spectroscopy, Photoluminescence Spectroscopy, Four-Point Probe, Vector Network Analyzer (VNA) |
 
-## Freelance work I can help with
+## Freelance & Technical Services
 
-- Machine learning models that predict material properties, with clear explanations of what drives them
-- Collecting and cleaning materials data from published papers
-- Interactive web apps for prediction and process calculations, such as the furnace charge optimizer I built during an internship at QADCAST
-- Data analysis and figures for research
+I undertake research-oriented computational and data-driven projects, including:
+
+- **Machine Learning for Materials Science:** Developing predictive models for material properties, model optimization, interpretability, and data-driven materials design.
+- **Materials Data Curation:** Extracting, compiling, cleaning, and structuring experimental and computational materials data from scientific literature.
+- **Scientific Software Development:** Building interactive web applications and computational tools for materials prediction, engineering calculations, and process optimization.
+- **Scientific Computing & Data Analysis:** Statistical analysis, scientific visualization, computational workflows, and publication-quality figures.
 
 ## Contact
 
