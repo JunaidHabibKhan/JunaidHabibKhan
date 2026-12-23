@@ -1,6 +1,8 @@
 <img src="assets/banner.svg" alt="Junaid Habib, computational materials science and machine learning" width="100%">
 
-I am a materials engineer who uses atomistic simulation and machine learning to understand and design materials for batteries, hydrogen storage and electromagnetic shielding. I also have hands-on experience making and testing materials in the lab.
+I am a Computational Materials Researcher working at the intersection of Artificial Intelligence (AI), Machine Learning, and Atomistic Simulations.
+
+My research focuses on integrating data-driven approaches with atomistic-scale computational methods to understand, predict, and design material behaviour. I aim to bridge the gap between computational predictions and experimentally observed outcomes by leveraging AI to guide better-designed experiments, accelerate materials discovery, and develop a deeper understanding of structure–property relationships.
 
 Contact: [junaidhabib1097@gmail.com](mailto:junaidhabib1097@gmail.com)
 
