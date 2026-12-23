@@ -7,7 +7,7 @@ My research focuses on integrating data-driven approaches with atomistic-scale c
 Contact: [junaidhabib1097@gmail.com](mailto:junaidhabib1097@gmail.com)
 
 - **Education:** BS in Metallurgy and Materials Engineering, PIEAS, Islamabad (2026). CGPA 3.92/4.00, first in a class of 39, Gold Medal
-- **Research:** computational researcher at [DREAM](https://materialsdream.org), working on machine learning potentials for solid-state battery interfaces
+- **Research:** Research: Computational Materials Researcher at [DREAM](https://materialsdream.org), developing DFT-trained neural-network interatomic potentials to investigate atomic-scale degradation mechanisms and interfacial dynamics at Li₆PS₅Cl/LiCoO₂ solid-state battery interfaces. Integrating AIMD, machine-learning potential development, and large-scale molecular dynamics simulations.
 - **Publications:** two first-author manuscripts under review, both on machine learning for EMI shielding composites
 
 ## Projects
