@@ -12,15 +12,14 @@ Contact: [junaidhabib1097@gmail.com](mailto:junaidhabib1097@gmail.com)
 
 ## Projects
 
-<table>
-<tr>
+
 <td width="50%" valign="top">
-<img src="assets/battery.png" alt="Workflow from DFT and AIMD data to a neural network potential and large-scale molecular dynamics" width="100%">
-<h3><a href="https://github.com/JunaidHabibKhan/lpscl-lco-interface-mlff">Solid-state battery interfaces</a></h3>
-<p>Studying how the Li₆PS₅Cl/LiCoO₂ interface degrades, using a neural network potential trained on first-principles data.</p>
-<p><b>Potential trained on 25,000 configurations, with an energy error of 7 meV/atom.</b> Interface simulations are running.</p>
-<p><a href="https://github.com/JunaidHabibKhan/lpscl-lco-interface-mlff">View the project</a></p>
-<p><code>DFT</code> <code>AIMD</code> <code>n2p2</code> <code>LAMMPS</code></p>
+<img src="assets/battery.png" alt="DFT and AIMD data generation, neural network interatomic potential training, and large-scale molecular dynamics workflow" width="100%">
+<h3><a href="https://github.com/JunaidHabibKhan/lpscl-lco-interface-mlff">Machine Learning-Accelerated Investigation of Solid-State Battery Interfaces</a></h3>
+<p>Investigating atomic-scale degradation mechanisms and interfacial dynamics at Li₆PS₅Cl solid electrolyte/LiCoO₂ cathode interfaces using machine-learning interatomic potentials.</p>
+<p>Developed a DFT-trained neural network potential using 25,000 AIMD configurations, achieving an energy RMSE of 7 meV/atom and a force RMSE of 0.13–0.15 eV/Å. Performing large-scale molecular dynamics simulations to investigate temperature-dependent interfacial degradation across different LiCoO₂ crystallographic orientations.</p>
+<p><a href="https://github.com/JunaidHabibKhan/lpscl-lco-interface-mlff">Explore the project</a></p>
+<p><code>DFT</code> <code>AIMD</code> <code>Machine Learning Potentials</code> <code>n2p2</code> <code>LAMMPS</code></p>
 </td>
 <td width="50%" valign="top">
 <img src="assets/argyrodite.png" alt="Predicted against measured ionic conductivity of argyrodites" width="100%">
